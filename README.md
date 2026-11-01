@@ -3,9 +3,13 @@
   <img width="100%" src="assets/hero-light.svg" alt="yuroyami. Kotlin for everything.">
 </picture>
 
-What's better than something that still calls native APIs and compiles like native code for literally every platform out there? I love Kotlin. I also love Compose multiplatform, which provided the final missing piece of the whole thing, UI shared code.
+What's better than something that calls native APIs and compiles like native code and allows writing such code once for literally every platform out there? I love Kotlin and love Compose multiplatform.
 
-That's why you'll find me writing everything for Kotlin and in Kotlin. I believe this will be the mainstream framework to go with when it comes to multiplatform app development. You'll find some nice libraries updated regularly to be up to speed with Kotlin's evolution, including the latest Koltin Toolchain (KTC, previously Amper) build system that replaces Gradle and rids you of the extra Gradle daemon burden :p
+That's why here you'll find me writing everything for Kotlin and in Kotlin. I believe it'll be the mainstream framework to go with as far as multiplatform app development is concerned. You'll find some nice libraries on my GitHub updated regularly to be up to speed with Kotlin's evolution.
+
+Most if not all my projects use the new (previously known as Amper) Kotlin Toolchain (which replaces Gradle) build system. It uses YAML, preconfigures a lot of things for you, and it supports libs and apps alike. Also, no more Gradle daemon, just a Kotlin one :)
+
+Enough about what's Kotlin and check my featured stuff written in Kotlin and for Kotlin: 
 
 ## Featured
 
