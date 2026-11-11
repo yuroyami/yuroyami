@@ -3,13 +3,11 @@
   <img width="100%" src="assets/hero-light.svg" alt="yuroyami. Kotlin for everything.">
 </picture>
 
-What's better than something that calls native APIs and compiles like native code and allows writing such code once for literally every platform out there? I love Kotlin and love Compose multiplatform.
+I write Kotlin for Android, iOS, desktop and the web out of one codebase thanks to Kotlin multiplatform, with Compose Multiplatform wherever there's a UI. Most of what lives here is libraries. Where something can be done in pure Kotlin that's how I do it, which means most of them sit in commonMain with no JNI and no cinterop underneath.
 
-That's why here you'll find me writing everything for Kotlin and in Kotlin. I believe it'll be the mainstream framework to go with as far as multiplatform app development is concerned. You'll find some nice libraries on my GitHub updated regularly to be up to speed with Kotlin's evolution.
+Builds run on the Kotlin Toolchain (formerly Amper) instead of Gradle. It's still in Alpha and I use it anyway because a short YAML file does what my build scripts used to and it handles libraries and apps the same way.
 
-Most if not all my projects use the new (previously known as Amper) Kotlin Toolchain (which replaces Gradle) build system. It uses YAML, preconfigures a lot of things for you, and it supports libs and apps alike. Also, no more Gradle daemon, just a Kotlin one :)
-
-Enough about what's Kotlin and check my featured stuff written in Kotlin and for Kotlin: 
+Start here:
 
 ## Featured
 
