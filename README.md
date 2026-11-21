@@ -63,13 +63,14 @@ Set your app name, icon, version, and IDs once, in one Gradle block. Android, iO
 
 ### Kodecs
 
-| **[ImageKodec](https://github.com/yuroyami/ImageKodec)** | **[ArchiveKodec](https://github.com/yuroyami/ArchiveKodec)** | **[AudioKodec](https://github.com/yuroyami/AudioKodec)** |
-| :---: | :---: | :---: |
+| **[ImageKodec](https://github.com/yuroyami/ImageKodec)** | **[ArchiveKodec](https://github.com/yuroyami/ArchiveKodec)** |
+| :---: | :---: |
 
 ### More
 
 | Library | Purpose |
 | :--- | :--- |
+| **[KiteAudio](https://github.com/yuroyami/KiteAudio)** | Decode and encode audio files, read and write MIDI, play SoundFont instruments, and send sound to the speakers, all from shared code. |
 | **[KiteJS](https://github.com/yuroyami/KiteJS)** | Run JavaScript from shared code, with Rhino or QuickJS behind one API. |
 | **[KiteCore](https://github.com/yuroyami/KiteCore)** | The small helpers every project rewrites, like `String.format()` and `Dispatchers.IO` in commonMain. |
 | **[Kite3D](https://github.com/yuroyami/Kite3D)** | 3D math: vectors, matrices, quaternions, and bounding volumes, with the same API as three.js. |
@@ -80,9 +81,6 @@ Set your app name, icon, version, and IDs once, in one Gradle block. Android, iO
 | Library | Purpose |
 | :--- | :--- |
 | **KiteQR** | Scan and create QR codes and barcodes. |
-| **KiteSynth** | A synthesizer: it reads a SoundFont, takes MIDI notes, and turns them into sound. |
-| **KiteRT** | Real-time audio output. Your code makes the samples, and KiteRT sends them to the speakers. |
-| **KiteMIDI** | Read and write MIDI files, and talk to real instruments over USB and Bluetooth. |
 | **KiteTorrent** | Download and seed torrents from shared code: magnet links, encryption, peer discovery. |
 
 <div align="center">
