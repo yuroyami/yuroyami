@@ -3,11 +3,7 @@
   <img width="100%" src="assets/hero-light.svg" alt="yuroyami. Kotlin for everything.">
 </picture>
 
-I write Kotlin for Android, iOS, desktop and the web out of one codebase thanks to Kotlin multiplatform, with Compose Multiplatform wherever there's a UI. Most of what lives here is libraries. Where something can be done in pure Kotlin that's how I do it, which means most of them sit in commonMain with no JNI and no cinterop underneath.
-
-Builds run on the Kotlin Toolchain (formerly Amper) instead of Gradle. It's still in Alpha and I use it anyway because a short YAML file does what my build scripts used to and it handles libraries and apps the same way.
-
-Start here:
+I write Kotlin-related stuff for Android iOS Desktop (Windows Linux macOS) and the web, out of one codebase, thanks to Kotlin multiplatform and Compose Multiplatform UI.
 
 ## Featured
 
