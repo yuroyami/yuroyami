@@ -30,8 +30,8 @@ PROJECTS = {
 }
 MIN_STARS = 10
 THEMES = {
-    "light": dict(bg="#7F52FF", bg_o=".10", line="#7F52FF", line_o=".35", text="#4A2BB0", star="#B26A00", dim="#59636E"),
-    "dark": dict(bg="#7F52FF", bg_o=".20", line="#A58BFF", line_o=".40", text="#CDBEFF", star="#F2C04B", dim="#9198A1"),
+    "light": dict(bg="#F6F8FA", line="#D1D9E0", text="#1F2328", star="#9A6700", dim="#59636E"),
+    "dark": dict(bg="#161B22", line="#30363D", text="#F0F6FC", star="#E3B341", dim="#9198A1"),
 }
 
 
@@ -80,12 +80,12 @@ def pill(stars, version, when, fallback, c):
     x, body = 4, ""
     for i, ((t, color, weight), pw) in enumerate(zip(parts, widths)):
         if i:
-            body += f'<path d="M{x:.1f} 7V17" stroke="{c["line"]}" stroke-opacity="{c["line_o"]}"/>'
+            body += f'<path d="M{x:.1f} 7V17" stroke="{c["line"]}"/>'
         body += f'<text x="{x + pw / 2:.1f}" y="16.4" text-anchor="middle" font-weight="{weight}" fill="{color}">{t}</text>'
         x += pw
     label = ", ".join(t for t, _, _ in parts)
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="32" viewBox="0 -8 {w} 32" role="img" aria-label="{label}">'
-            f'<rect x=".5" y=".5" width="{w - 1}" height="23" rx="11.5" fill="{c["bg"]}" fill-opacity="{c["bg_o"]}" stroke="{c["line"]}" stroke-opacity="{c["line_o"]}"/>'
+            f'<rect x=".5" y=".5" width="{w - 1}" height="23" rx="11.5" fill="{c["bg"]}" stroke="{c["line"]}"/>'
             f'<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="12">{body}</g></svg>\n')
 
 

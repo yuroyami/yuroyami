@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="331" viewBox="0 -17 600 331"><defs><linearGradient id="tb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#261431"/><stop offset="1" stop-color="#461853"/></linearGradient><clipPath id="tc"><rect width="600" height="300" rx="30"/></clipPath></defs><g clip-path="url(#tc)"><rect width="600" height="300" fill="url(#tb)"/></g><rect x="1.5" y="1.5" width="597" height="297" rx="28.5" fill="none" stroke="#671c75" stroke-opacity=".6" stroke-width="3"/><svg x="194.3" y="47.3" width="211.5" height="211.5" viewBox="0 0 1254 1254">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="331" viewBox="0 -17 600 331"><rect x="1.5" y="1.5" width="597" height="297" rx="28.5" fill="#161B22" stroke="#30363D" stroke-width="3"/><svg x="194.3" y="47.3" width="211.5" height="211.5" viewBox="0 0 1254 1254">
   <title id="title">KitePlayer logo</title>
   <desc id="desc">A wind-loaded diamond kite formed by violet, magenta, plum, and coral sail fields around a white right-facing play form.</desc>
   <defs>
