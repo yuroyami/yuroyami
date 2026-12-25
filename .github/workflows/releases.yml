@@ -1,4 +1,4 @@
-name: Refresh release pills
+name: Refresh project cards
 
 on:
   schedule:
@@ -17,9 +17,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - run: |
-          git add assets/releases
+          git add assets/cards
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh release pills"
+          git commit -m "chore: refresh project cards"
           git push

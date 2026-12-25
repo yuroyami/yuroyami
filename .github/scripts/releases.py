@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Draws one pill per project: stars, last release and its month.
+"""Draws one card per project: logo, name, stars, last release and its month.
 Reads GitHub releases, or Maven Central when a project has none there."""
 import datetime, json, os, pathlib, re, sys, urllib.error, urllib.request
 
-OUT = pathlib.Path(__file__).resolve().parents[2] / "assets" / "releases"
+ASSETS = pathlib.Path(__file__).resolve().parents[2] / "assets"
+OUT = ASSETS / "cards"
 # file name: (repository, Maven artifact, text when there is no release)
 PROJECTS = {
     "synkplay": ("syncplay-mobile", None, "Not released yet"),
@@ -29,10 +30,33 @@ PROJECTS = {
     "fet-mcp": ("FET-MCP", None, "Not released yet"),
 }
 MIN_STARS = 10
-THEMES = {
-    "light": dict(bg="#F6F8FA", line="#D1D9E0", text="#1F2328", star="#9A6700", dim="#59636E"),
-    "dark": dict(bg="#161B22", line="#30363D", text="#F0F6FC", star="#E3B341", dim="#9198A1"),
+# file name: (title, card width, logo width or None, logo shift right, logo shift down)
+CARDS = {
+    "synkplay": ("Synkplay", 935, 170, 0, 0),
+    "pingy": ("PINGY", 935, 170, 0, 0),
+    "kiteplayer": ("KitePlayer", 600, 212, 0, 3),
+    "kiteffmpeg": ("KiteFFmpeg", 600, 234, 0, 0),
+    "kitepdf": ("KitePDF", 600, 347, 0, 0),
+    "kiteaudio": ("KiteAudio", 600, 168, 0, 0),
+    "imagekodec": ("ImageKodec", 600, 175, 0, 0),
+    "archivekodec": ("ArchiveKodec", 600, 176, 0, 0),
+    "kiteplot": ("KitePlot", 600, 162, 0, 0),
+    "kitecanvas": ("KiteCanvas", 600, 362, 0, 0),
+    "kite3d": ("Kite3D", 600, 161, 0, 0),
+    "kitefont": ("KiteFont", 600, 354, 0, 0),
+    "kiteqr": ("KiteQR", 600, 176, 0, 0),
+    "kitetorrent": ("KiteTorrent", 600, 208, -7, -2),
+    "kitejs": ("KiteJS", 600, 197, 0, 0),
+    "kitecore": ("KiteCore", 600, 171, 0, 0),
+    "libmpvkt": ("libmpvKt", 600, 306, 0, 0),
+    "kiteweb": ("KiteWeb", 1935, 216, 0, 0),
+    "kiteconfig": ("KiteConfig", 1935, 148, 0, 0),
+    "kmp-template": ("kmp-template", 935, None, 0, 0),
+    "fet-mcp": ("FET-MCP", 935, None, 0, 0),
 }
+# The card is dark on every GitHub theme, so the title keeps its contrast.
+BG, LINE, PILL, TEXT, STAR, DIM = "#161B22", "#30363D", "#262C36", "#F0F6FC", "#E3B341", "#9198A1"
+FONT = "-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif"
 
 
 def get(url):
@@ -67,26 +91,48 @@ def lookup(repo, artifact):
     return stars, None, None
 
 
-def pill(stars, version, when, fallback, c):
+def pill(stars, version, when, fallback, cx, y):
     parts = []
     if stars >= MIN_STARS:
-        parts.append((f"★ {stars}", c["star"], 700))
+        parts.append((f"★ {stars}", STAR, 700))
     if version:
-        parts += [(version.replace("v0.0.0-", ""), c["text"], 700), (when, c["dim"], 500)]
+        parts += [(version.replace("v0.0.0-", ""), TEXT, 600), (when, DIM, 500)]
     else:
-        parts.append((fallback, c["dim"], 500))
-    widths = [len(t) * 7.1 + (28 if t[0] == "★" else 22) for t, _, _ in parts]
-    w = round(sum(widths) + 8)
-    x, body = 4, ""
+        parts.append((fallback, DIM, 500))
+    widths = [len(t) * 16.5 + (62 if t[0] == "★" else 48) for t, _, _ in parts]
+    w = sum(widths) + 12
+    x = cx - w / 2 + 6
+    body = f'<rect x="{cx - w / 2:.1f}" y="{y}" width="{w:.1f}" height="56" rx="28" fill="{PILL}"/>'
     for i, ((t, color, weight), pw) in enumerate(zip(parts, widths)):
         if i:
-            body += f'<path d="M{x:.1f} 7V17" stroke="{c["line"]}"/>'
-        body += f'<text x="{x + pw / 2:.1f}" y="16.4" text-anchor="middle" font-weight="{weight}" fill="{color}">{t}</text>'
+            body += f'<path d="M{x:.1f} {y + 17}v22" stroke="#444C56" stroke-width="2"/>'
+        body += f'<text x="{x + pw / 2:.1f}" y="{y + 38}" font-size="28" font-weight="{weight}" fill="{color}">{t}</text>'
         x += pw
-    label = ", ".join(t for t, _, _ in parts)
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="32" viewBox="0 -8 {w} 32" role="img" aria-label="{label}">'
-            f'<rect x=".5" y=".5" width="{w - 1}" height="23" rx="11.5" fill="{c["bg"]}" stroke="{c["line"]}"/>'
-            f'<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="12">{body}</g></svg>\n')
+    return body, ", ".join(t for t, _, _ in parts)
+
+
+def logo(name, width, cx, cy):
+    """Returns the logo as a nested SVG, centered on (cx, cy)."""
+    svg = (ASSETS / "logos" / f"{name}.svg").read_text()
+    root = re.search(r"<svg\b[^>]*>", svg)
+    box = re.search(r'viewBox="([^"]+)"', root[0])[1]
+    _, _, w, h = map(float, box.split())
+    height = width * h / w
+    return (f'<svg x="{cx - width / 2:.1f}" y="{cy - height / 2:.1f}" width="{width}" height="{height:.1f}" viewBox="{box}">'
+            + svg[root.end():].strip())
+
+
+def card(name, data, fallback):
+    title, w, logo_width, dx, dy = CARDS[name]
+    top = 254 if logo_width else 24  # where the title block starts
+    h = top + 176
+    art = logo(name, logo_width, w / 2 + dx, 144 + dy) if logo_width else ""
+    stats, label = pill(*data, fallback, w / 2, top + 88)
+    # The 17 units above the card match the padding of the table cell on the sides.
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h + 17}" viewBox="0 -17 {w} {h + 17}" role="img" aria-label="{title}: {label}">'
+            f'<rect x="1.5" y="1.5" width="{w - 3}" height="{h - 3}" rx="28.5" fill="{BG}" stroke="{LINE}" stroke-width="3"/>{art}'
+            f'<g font-family="{FONT}" text-anchor="middle">'
+            f'<text x="{w / 2:g}" y="{top + 57}" font-size="54" font-weight="700" fill="{TEXT}">{title}</text>{stats}</g></svg>\n')
 
 
 def main():
@@ -94,8 +140,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for name, (repo, artifact, fallback) in PROJECTS.items():
         data = given[name] if given else lookup(repo, artifact)
-        for theme, colors in THEMES.items():
-            (OUT / f"{name}-{theme}.svg").write_text(pill(*data, fallback, colors))
+        (OUT / f"{name}.svg").write_text(card(name, data, fallback))
         print(name, *data)
 
 
