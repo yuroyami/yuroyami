@@ -153,11 +153,11 @@ I write Kotlin-related stuff for Android iOS Desktop (Windows Linux macOS) and t
 <table>
 <tr>
 <td align="center" valign="top" width="50%">
-<b><a href="https://github.com/yuroyami/kmp-template">kmp-template</a></b><br><a href="https://github.com/yuroyami/kmp-template/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/releases/kmp-template-dark.svg"><img src="assets/releases/kmp-template-light.svg"  alt="Last release of kmp-template"></picture></a>
+<p></p><b><a href="https://github.com/yuroyami/kmp-template">kmp-template</a></b><br><a href="https://github.com/yuroyami/kmp-template/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/releases/kmp-template-dark.svg"><img src="assets/releases/kmp-template-light.svg"  alt="Last release of kmp-template"></picture></a>
 <p><sub>A starter app for Android and iOS with one Compose UI: navigation, themes and saved preferences are ready.</sub></p><p></p>
 </td>
 <td align="center" valign="top" width="50%">
-<b><a href="https://github.com/yuroyami/FET-MCP">FET-MCP</a></b><br><a href="https://github.com/yuroyami/FET-MCP/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/releases/fet-mcp-dark.svg"><img src="assets/releases/fet-mcp-light.svg"  alt="Last release of FET-MCP"></picture></a>
+<p></p><b><a href="https://github.com/yuroyami/FET-MCP">FET-MCP</a></b><br><a href="https://github.com/yuroyami/FET-MCP/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/releases/fet-mcp-dark.svg"><img src="assets/releases/fet-mcp-light.svg"  alt="Last release of FET-MCP"></picture></a>
 <p><sub>An MCP server that lets an AI assistant build school timetables with FET.</sub></p><p></p>
 </td>
 </tr>
