@@ -75,7 +75,7 @@ def pill(stars, version, when, fallback, c):
         parts += [(version.replace("v0.0.0-", ""), c["text"], 700), (when, c["dim"], 500)]
     else:
         parts.append((fallback, c["dim"], 500))
-    widths = [len(t) * 7.1 + 18 for t, _, _ in parts]
+    widths = [len(t) * 7.1 + (28 if t[0] == "★" else 22) for t, _, _ in parts]
     w = round(sum(widths) + 8)
     x, body = 4, ""
     for i, ((t, color, weight), pw) in enumerate(zip(parts, widths)):
@@ -84,7 +84,7 @@ def pill(stars, version, when, fallback, c):
         body += f'<text x="{x + pw / 2:.1f}" y="16.4" text-anchor="middle" font-weight="{weight}" fill="{color}">{t}</text>'
         x += pw
     label = ", ".join(t for t, _, _ in parts)
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="24" viewBox="0 0 {w} 24" role="img" aria-label="{label}">'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="32" viewBox="0 -8 {w} 32" role="img" aria-label="{label}">'
             f'<rect x=".5" y=".5" width="{w - 1}" height="23" rx="11.5" fill="{c["bg"]}" fill-opacity="{c["bg_o"]}" stroke="{c["line"]}" stroke-opacity="{c["line_o"]}"/>'
             f'<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="12">{body}</g></svg>\n')
 
