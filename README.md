@@ -7,7 +7,7 @@
 
 I write Kotlin-related stuff for Android iOS Desktop (Windows Linux macOS) and the web, out of one codebase, thanks to Kotlin multiplatform and Compose Multiplatform UI.
 
-### Apps
+### Apps <img src="https://img.shields.io/badge/100%25_Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" align="absmiddle" alt="100% Kotlin">
 
 <table>
 <tr>
@@ -16,7 +16,7 @@ I write Kotlin-related stuff for Android iOS Desktop (Windows Linux macOS) and t
 </tr>
 </table>
 
-### Libraries
+### Libraries <img src="https://img.shields.io/badge/100%25_Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" align="absmiddle" alt="100% Kotlin">
 
 <table>
 <tr>
@@ -46,7 +46,7 @@ I write Kotlin-related stuff for Android iOS Desktop (Windows Linux macOS) and t
 </tr>
 </table>
 
-### Plugins and tools
+### Plugins and tools <img src="https://img.shields.io/badge/100%25_Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" align="absmiddle" alt="100% Kotlin">
 
 <table>
 <tr>
