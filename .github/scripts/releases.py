@@ -55,7 +55,7 @@ CARDS = {
     "fet-mcp": ("FET-MCP", 935, None, 0, 0),
 }
 # The card is dark on every GitHub theme, so the title keeps its contrast.
-BG, LINE, PILL, TEXT, STAR, DIM = "#161B22", "#30363D", "#262C36", "#F0F6FC", "#E3B341", "#9198A1"
+BG, LINE, TEXT, STAR, DIM = "#161B22", "#30363D", "#F0F6FC", "#E3B341", "#9198A1"
 FONT = "-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif"
 
 
@@ -91,7 +91,7 @@ def lookup(repo, artifact):
     return stars, None, None
 
 
-def pill(stars, version, when, fallback, cx, y):
+def stats_row(stars, version, when, fallback, cx, y):
     parts = []
     if stars >= MIN_STARS:
         parts.append((f"★ {stars}", STAR, 700))
@@ -100,9 +100,8 @@ def pill(stars, version, when, fallback, cx, y):
     else:
         parts.append((fallback, DIM, 500))
     widths = [len(t) * 16.5 + (62 if t[0] == "★" else 48) for t, _, _ in parts]
-    w = sum(widths) + 12
-    x = cx - w / 2 + 6
-    body = f'<rect x="{cx - w / 2:.1f}" y="{y}" width="{w:.1f}" height="56" rx="28" fill="{PILL}"/>'
+    x = cx - sum(widths) / 2
+    body = ""
     for i, ((t, color, weight), pw) in enumerate(zip(parts, widths)):
         if i:
             body += f'<path d="M{x:.1f} {y + 17}v22" stroke="#444C56" stroke-width="2"/>'
@@ -125,9 +124,9 @@ def logo(name, width, cx, cy):
 def card(name, data, fallback):
     title, w, logo_width, dx, dy = CARDS[name]
     top = 254 if logo_width else 24  # where the title block starts
-    h = top + 176
+    h = top + 160
     art = logo(name, logo_width, w / 2 + dx, 144 + dy) if logo_width else ""
-    stats, label = pill(*data, fallback, w / 2, top + 88)
+    stats, label = stats_row(*data, fallback, w / 2, top + 78)
     # The 17 units above the card match the padding of the table cell on the sides.
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h + 17}" viewBox="0 -17 {w} {h + 17}" role="img" aria-label="{title}: {label}">'
             f'<rect x="1.5" y="1.5" width="{w - 3}" height="{h - 3}" rx="28.5" fill="{BG}" stroke="{LINE}" stroke-width="3"/>{art}'
