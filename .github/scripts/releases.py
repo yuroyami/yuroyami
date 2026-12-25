@@ -29,7 +29,7 @@ PROJECTS = {
     "kmp-template": ("kmp-template", None, "Template"),
     "fet-mcp": ("FET-MCP", None, "Not released yet"),
 }
-MIN_STARS = 10
+MIN_STARS = 1
 # file name: (title, card width, logo width or None, logo shift right, logo shift down)
 CARDS = {
     "synkplay": ("Synkplay", 935, 170, 0, 0),
