@@ -25,24 +25,24 @@ One codebase for Android, iOS, desktop and web.
 <td align="center" width="280"><br><a href="https://github.com/yuroyami/KiteFFmpeg"><img src="assets/logos/kiteffmpeg.svg" height="72" alt="KiteFFmpeg logo"></a><br><br><b><a href="https://github.com/yuroyami/KiteFFmpeg">KiteFFmpeg</a></b> <a href="https://github.com/yuroyami/KiteFFmpeg/stargazers"><img src="https://img.shields.io/github/stars/yuroyami/KiteFFmpeg?style=flat-square&label=%E2%98%85&labelColor=444c56&color=444c56" align="absmiddle" alt="stars"></a><br><sub>FFmpeg, one dependency</sub><br><br></td>
 </tr>
 <tr>
-<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteAudio">KiteAudio</a></b><br><sub>Audio codecs, MIDI, synth</sub></td>
-<td align="center" width="280"><b><a href="https://github.com/yuroyami/ImageKodec">ImageKodec</a></b><br><sub>Image codecs</sub></td>
-<td align="center" width="280"><b><a href="https://github.com/yuroyami/ArchiveKodec">ArchiveKodec</a></b><br><sub>Archives and compression</sub></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/KiteAudio"><img src="assets/logos/kiteaudio.svg" height="72" alt="KiteAudio logo"></a><br><br><b><a href="https://github.com/yuroyami/KiteAudio">KiteAudio</a></b><br><sub>Audio codecs, MIDI, synth</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/ImageKodec"><img src="assets/logos/imagekodec.svg" height="72" alt="ImageKodec logo"></a><br><br><b><a href="https://github.com/yuroyami/ImageKodec">ImageKodec</a></b><br><sub>Image codecs</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/ArchiveKodec"><img src="assets/logos/archivekodec.svg" height="72" alt="ArchiveKodec logo"></a><br><br><b><a href="https://github.com/yuroyami/ArchiveKodec">ArchiveKodec</a></b><br><sub>Archives and compression</sub><br><br></td>
 </tr>
 <tr>
-<td align="center" width="280"><b><a href="https://github.com/yuroyami/KitePlot">KitePlot</a></b><br><sub>2D and 3D plots</sub></td>
-<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteCanvas">KiteCanvas</a></b><br><sub>Pixels and vectors</sub></td>
-<td align="center" width="280"><b><a href="https://github.com/yuroyami/Kite3D">Kite3D</a></b><br><sub>3D math</sub></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/KitePlot"><img src="assets/logos/kiteplot.svg" height="72" alt="KitePlot logo"></a><br><br><b><a href="https://github.com/yuroyami/KitePlot">KitePlot</a></b><br><sub>2D and 3D plots</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/KiteCanvas"><img src="assets/logos/kitecanvas.svg" height="72" alt="KiteCanvas logo"></a><br><br><b><a href="https://github.com/yuroyami/KiteCanvas">KiteCanvas</a></b><br><sub>Pixels and vectors</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/Kite3D"><img src="assets/logos/kite3d.svg" height="72" alt="Kite3D logo"></a><br><br><b><a href="https://github.com/yuroyami/Kite3D">Kite3D</a></b><br><sub>3D math</sub><br><br></td>
 </tr>
 <tr>
-<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteFont">KiteFont</a></b><br><sub>Fonts and text shaping</sub></td>
-<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteQR">KiteQR</a></b><br><sub>QR and barcodes</sub></td>
-<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteTorrent">KiteTorrent</a></b><br><sub>BitTorrent engine</sub></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/KiteFont"><img src="assets/logos/kitefont.svg" height="72" alt="KiteFont logo"></a><br><br><b><a href="https://github.com/yuroyami/KiteFont">KiteFont</a></b><br><sub>Fonts and text shaping</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/KiteQR"><img src="assets/logos/kiteqr.svg" height="72" alt="KiteQR logo"></a><br><br><b><a href="https://github.com/yuroyami/KiteQR">KiteQR</a></b><br><sub>QR and barcodes</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/KiteTorrent"><img src="assets/logos/kitetorrent.svg" height="72" alt="KiteTorrent logo"></a><br><br><b><a href="https://github.com/yuroyami/KiteTorrent">KiteTorrent</a></b><br><sub>BitTorrent engine</sub><br><br></td>
 </tr>
 <tr>
-<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteJS">KiteJS</a></b><br><sub>JavaScript engine</sub></td>
-<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteCore">KiteCore</a></b><br><sub>Missing stdlib bits</sub></td>
-<td align="center" width="280"><b><a href="https://github.com/yuroyami/libmpv-kotlin-multiplatform">libmpvKt</a></b><br><sub>mpv for Android</sub></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/KiteJS"><img src="assets/logos/kitejs.svg" height="72" alt="KiteJS logo"></a><br><br><b><a href="https://github.com/yuroyami/KiteJS">KiteJS</a></b><br><sub>JavaScript engine</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/KiteCore"><img src="assets/logos/kitecore.svg" height="72" alt="KiteCore logo"></a><br><br><b><a href="https://github.com/yuroyami/KiteCore">KiteCore</a></b><br><sub>Missing stdlib bits</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/libmpv-kotlin-multiplatform"><img src="assets/logos/libmpvkt.svg" height="72" alt="libmpvKt logo"></a><br><br><b><a href="https://github.com/yuroyami/libmpv-kotlin-multiplatform">libmpvKt</a></b><br><sub>mpv for Android</sub><br><br></td>
 </tr>
 </table>
 
