@@ -7,7 +7,7 @@
 
 <div align="center">
 
-I write Kotlin-related stuff for Android iOS Desktop (Windows Linux macOS) and the web, out of one codebase, thanks to Kotlin multiplatform and Compose Multiplatform UI.
+I write Kotlin-related stuff for Android iOS Desktop (Windows Linux macOS) and the web, thanks to Kotlin multiplatform and Compose Multiplatform UI.
 
 ### Apps &nbsp;<img src="https://img.shields.io/badge/100%25_Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" align="absmiddle" alt="100% Kotlin">
 
@@ -142,19 +142,22 @@ I write Kotlin-related stuff for Android iOS Desktop (Windows Linux macOS) and t
 
 <table>
 <tr>
-<td align="center" valign="top" width="33.33%">
-<a href="https://github.com/yuroyami/KiteConfig"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/kiteconfig-dark.png"><img src="assets/tiles/kiteconfig-light.png" width="253" alt="KiteConfig logo"></picture></a>
+<td align="center" valign="top" width="100%">
+<a href="https://github.com/yuroyami/KiteConfig"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/kiteconfig-dark.png"><img src="assets/tiles/kiteconfig-light.png" width="819" alt="KiteConfig logo"></picture></a>
 <br><b><a href="https://github.com/yuroyami/KiteConfig">KiteConfig</a></b><br><a href="https://github.com/yuroyami/KiteConfig/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/releases/kiteconfig-dark.svg"><img src="assets/releases/kiteconfig-light.svg"  alt="Last release of KiteConfig"></picture></a>
 <p><sub>A Gradle plugin that sets your app name, icon, version and IDs once, for Android, iOS and desktop.</sub></p><p></p>
 </td>
-<td align="center" valign="top" width="33.33%">
-<a href="https://github.com/yuroyami/kmp-template"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/kmp-template-dark.svg"><img src="assets/tiles/kmp-template-light.svg" width="253" alt="kmp-template logo"></picture></a>
-<br><b><a href="https://github.com/yuroyami/kmp-template">kmp-template</a></b><br><a href="https://github.com/yuroyami/kmp-template/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/releases/kmp-template-dark.svg"><img src="assets/releases/kmp-template-light.svg"  alt="Last release of kmp-template"></picture></a>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
+<b><a href="https://github.com/yuroyami/kmp-template">kmp-template</a></b><br><a href="https://github.com/yuroyami/kmp-template/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/releases/kmp-template-dark.svg"><img src="assets/releases/kmp-template-light.svg"  alt="Last release of kmp-template"></picture></a>
 <p><sub>A starter app for Android and iOS with one Compose UI: navigation, themes and saved preferences are ready.</sub></p><p></p>
 </td>
-<td align="center" valign="top" width="33.33%">
-<a href="https://github.com/yuroyami/FET-MCP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/fet-mcp-dark.svg"><img src="assets/tiles/fet-mcp-light.svg" width="253" alt="FET-MCP logo"></picture></a>
-<br><b><a href="https://github.com/yuroyami/FET-MCP">FET-MCP</a></b><br><a href="https://github.com/yuroyami/FET-MCP/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/releases/fet-mcp-dark.svg"><img src="assets/releases/fet-mcp-light.svg"  alt="Last release of FET-MCP"></picture></a>
+<td align="center" valign="top" width="50%">
+<b><a href="https://github.com/yuroyami/FET-MCP">FET-MCP</a></b><br><a href="https://github.com/yuroyami/FET-MCP/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/releases/fet-mcp-dark.svg"><img src="assets/releases/fet-mcp-light.svg"  alt="Last release of FET-MCP"></picture></a>
 <p><sub>An MCP server that lets an AI assistant build school timetables with FET.</sub></p><p></p>
 </td>
 </tr>
