@@ -3,83 +3,56 @@
   <img width="100%" src="assets/hero-light.svg" alt="yuroyami. Kotlin for everything.">
 </picture>
 
-I write Kotlin-related stuff for Android iOS Desktop (Windows Linux macOS) and the web, out of one codebase, thanks to Kotlin multiplatform and Compose Multiplatform UI.
-
-## Featured
-
-<table align="left">
-<tr><td align="center" width="380">
-<br>
-<img src="assets/logos/synkplay.png" width="72" height="72" alt="Synkplay logo"><br><br>
-<b><a href="https://github.com/yuroyami/syncplay-mobile">Synkplay</a></b><br><br>
-<img src="https://img.shields.io/badge/App-7F52FF?style=flat-square" alt="App"> <a href="https://github.com/yuroyami/syncplay-mobile/stargazers"><img src="https://img.shields.io/github/stars/yuroyami/syncplay-mobile?style=flat-square&label=%E2%98%85&labelColor=444c56&color=444c56" alt="stars"></a><br><br>
-Watch videos in sync with friends on Android and iOS. Anyone on a computer can join the same room with Syncplay.
-<br><br>
-</td></tr>
-</table>
-
-<table align="right">
-<tr><td align="center" width="380">
-<br>
-<img src="assets/logos/kitepdf.svg" width="225" alt="KitePDF logo"><br><br>
-<b><a href="https://github.com/yuroyami/KitePDF">KitePDF</a></b><br><br>
-<img src="https://img.shields.io/badge/Library-7F52FF?style=flat-square" alt="Library"> <a href="https://github.com/yuroyami/KitePDF/stargazers"><img src="https://img.shields.io/github/stars/yuroyami/KitePDF?style=flat-square&label=%E2%98%85&labelColor=444c56&color=444c56" alt="stars"></a><br><br>
-Read, create, edit, and display PDFs, and open EPUB books. It is pure Kotlin, so the same code runs on Android, iOS, desktop, and the web.
-<br><br>
-</td></tr>
-</table>
-
-<br clear="both">
-
-<table align="left">
-<tr><td align="center" width="380">
-<br>
-<img src="assets/logos/kiteplayer.svg" width="72" alt="KitePlayer logo">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/logos/kiteffmpeg.svg" width="72" height="72" alt="KiteFFmpeg logo"><br><br>
-<b><a href="https://github.com/yuroyami/KitePlayer">KitePlayer</a></b> + <b><a href="https://github.com/yuroyami/KiteFFmpeg">KiteFFmpeg</a></b><br><br>
-<img src="https://img.shields.io/badge/Library-7F52FF?style=flat-square" alt="Library"> <a href="https://github.com/yuroyami/KitePlayer/stargazers"><img src="https://img.shields.io/github/stars/yuroyami/KitePlayer?style=flat-square&label=%E2%98%85&labelColor=444c56&color=444c56" alt="KitePlayer stars"></a> <a href="https://github.com/yuroyami/KiteFFmpeg/stargazers"><img src="https://img.shields.io/github/stars/yuroyami/KiteFFmpeg?style=flat-square&label=%E2%98%85&labelColor=444c56&color=444c56" alt="KiteFFmpeg stars"></a><br><br>
-KiteFFmpeg adds FFmpeg to your project as one Gradle dependency, with no NDK and nothing to install. Use it to convert, trim, and transcode video and audio. KitePlayer is a media player built on KiteFFmpeg. Its core is 100% Kotlin, so it plays the same on every platform. It supports subtitles, live streams, and hardware decoding.
-<br><br>
-</td></tr>
-</table>
-
-<table align="right">
-<tr><td align="center" width="380">
-<br>
-<img src="assets/logos/kiteconfig.png" width="72" alt="KiteConfig logo"><br><br>
-<b><a href="https://github.com/yuroyami/KiteConfig">KiteConfig</a></b><br><br>
-<img src="https://img.shields.io/badge/Gradle%20plugin-7F52FF?style=flat-square" alt="Gradle plugin"> <a href="https://github.com/yuroyami/KiteConfig/stargazers"><img src="https://img.shields.io/github/stars/yuroyami/KiteConfig?style=flat-square&label=%E2%98%85&labelColor=444c56&color=444c56" alt="stars"></a><br><br>
-Set your app name, icon, version, and IDs once, in one Gradle block. Android, iOS, and desktop all read from it, so they never drift apart.
-<br><br>
-</td></tr>
-</table>
-
-<br clear="both">
-
-## Other useful libraries
-
-### Kodecs
-
-| **[ImageKodec](https://github.com/yuroyami/ImageKodec)** | **[ArchiveKodec](https://github.com/yuroyami/ArchiveKodec)** |
-| :---: | :---: |
-
-### More
-
-| Library | Purpose |
-| :--- | :--- |
-| **[KiteAudio](https://github.com/yuroyami/KiteAudio)** | Decode and encode audio files, read and write MIDI, play SoundFont instruments, and send sound to the speakers, all from shared code. |
-| **[KiteJS](https://github.com/yuroyami/KiteJS)** | Run JavaScript from shared code, with Rhino or QuickJS behind one API. |
-| **[KiteCore](https://github.com/yuroyami/KiteCore)** | The small helpers every project rewrites, like `String.format()` and `Dispatchers.IO` in commonMain. |
-| **[Kite3D](https://github.com/yuroyami/Kite3D)** | 3D math: vectors, matrices, quaternions, and bounding volumes, with the same API as three.js. |
-| **[libmpvKt](https://github.com/yuroyami/libmpvKt)** | The mpv player engine for Android, prebuilt, with a typed Kotlin API. |
-
-## Upcoming Kite libraries
-
-| Library | Purpose |
-| :--- | :--- |
-| **KiteQR** | Scan and create QR codes and barcodes. |
-| **KiteTorrent** | Download and seed torrents from shared code: magnet links, encryption, peer discovery. |
-
 <div align="center">
+
+One codebase for Android, iOS, desktop and web.
+
+<table>
+<tr>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/syncplay-mobile"><img src="assets/logos/synkplay.png" height="72" alt="Synkplay logo"></a><br><br><b><a href="https://github.com/yuroyami/syncplay-mobile">Synkplay</a></b> <a href="https://github.com/yuroyami/syncplay-mobile/stargazers"><img src="https://img.shields.io/github/stars/yuroyami/syncplay-mobile?style=flat-square&label=%E2%98%85&labelColor=444c56&color=444c56" align="absmiddle" alt="stars"></a><br><sub>Watch together, in sync</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/KitePlayer"><img src="assets/logos/kiteplayer.svg" height="72" alt="KitePlayer logo"></a><br><br><b><a href="https://github.com/yuroyami/KitePlayer">KitePlayer</a></b> <a href="https://github.com/yuroyami/KitePlayer/stargazers"><img src="https://img.shields.io/github/stars/yuroyami/KitePlayer?style=flat-square&label=%E2%98%85&labelColor=444c56&color=444c56" align="absmiddle" alt="stars"></a><br><sub>Media player</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/KitePDF"><img src="assets/logos/kitepdf.svg" height="72" alt="KitePDF logo"></a><br><br><b><a href="https://github.com/yuroyami/KitePDF">KitePDF</a></b> <a href="https://github.com/yuroyami/KitePDF/stargazers"><img src="https://img.shields.io/github/stars/yuroyami/KitePDF?style=flat-square&label=%E2%98%85&labelColor=444c56&color=444c56" align="absmiddle" alt="stars"></a><br><sub>PDF and EPUB</sub><br><br></td>
+</tr>
+<tr>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/KiteFFmpeg"><img src="assets/logos/kiteffmpeg.svg" height="72" alt="KiteFFmpeg logo"></a><br><br><b><a href="https://github.com/yuroyami/KiteFFmpeg">KiteFFmpeg</a></b> <a href="https://github.com/yuroyami/KiteFFmpeg/stargazers"><img src="https://img.shields.io/github/stars/yuroyami/KiteFFmpeg?style=flat-square&label=%E2%98%85&labelColor=444c56&color=444c56" align="absmiddle" alt="stars"></a><br><sub>FFmpeg, one dependency</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/KiteConfig"><img src="assets/logos/kiteconfig.png" height="72" alt="KiteConfig logo"></a><br><br><b><a href="https://github.com/yuroyami/KiteConfig">KiteConfig</a></b> <a href="https://github.com/yuroyami/KiteConfig/stargazers"><img src="https://img.shields.io/github/stars/yuroyami/KiteConfig?style=flat-square&label=%E2%98%85&labelColor=444c56&color=444c56" align="absmiddle" alt="stars"></a><br><sub>One app config, every platform</sub><br><br></td>
+<td align="center" width="280"><br><a href="https://github.com/yuroyami/PINGY"><img src="assets/logos/pingy.png" height="72" alt="PINGY logo"></a><br><br><b><a href="https://github.com/yuroyami/PINGY">PINGY</a></b> <a href="https://github.com/yuroyami/PINGY/stargazers"><img src="https://img.shields.io/github/stars/yuroyami/PINGY?style=flat-square&label=%E2%98%85&labelColor=444c56&color=444c56" align="absmiddle" alt="stars"></a><br><sub>Live ping graphs</sub><br><br></td>
+</tr>
+</table>
+
+### Libraries
+
+<table>
+<tr>
+<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteAudio">KiteAudio</a></b><br><sub>Audio codecs, MIDI, synth</sub></td>
+<td align="center" width="280"><b><a href="https://github.com/yuroyami/ImageKodec">ImageKodec</a></b><br><sub>Image codecs</sub></td>
+<td align="center" width="280"><b><a href="https://github.com/yuroyami/ArchiveKodec">ArchiveKodec</a></b><br><sub>Archives and compression</sub></td>
+</tr>
+<tr>
+<td align="center" width="280"><b><a href="https://github.com/yuroyami/KitePlot">KitePlot</a></b><br><sub>2D and 3D plots</sub></td>
+<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteCanvas">KiteCanvas</a></b><br><sub>Pixels and vectors</sub></td>
+<td align="center" width="280"><b><a href="https://github.com/yuroyami/Kite3D">Kite3D</a></b><br><sub>3D math</sub></td>
+</tr>
+<tr>
+<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteFont">KiteFont</a></b><br><sub>Fonts and text shaping</sub></td>
+<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteQR">KiteQR</a></b><br><sub>QR and barcodes</sub></td>
+<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteTorrent">KiteTorrent</a></b><br><sub>BitTorrent engine</sub></td>
+</tr>
+<tr>
+<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteJS">KiteJS</a></b><br><sub>JavaScript engine</sub></td>
+<td align="center" width="280"><b><a href="https://github.com/yuroyami/KiteCore">KiteCore</a></b><br><sub>Missing stdlib bits</sub></td>
+<td align="center" width="280"><b><a href="https://github.com/yuroyami/libmpv-kotlin-multiplatform">libmpvKt</a></b><br><sub>mpv for Android</sub></td>
+</tr>
+</table>
+
+### Tools
+
+<table>
+<tr>
+<td align="center" width="420"><b><a href="https://github.com/yuroyami/kmp-template">kmp-template</a></b><br><sub>Android and iOS starter</sub></td>
+<td align="center" width="420"><b><a href="https://github.com/yuroyami/FET-MCP">FET-MCP</a></b><br><sub>School timetables with AI</sub></td>
+</tr>
+</table>
 
 <br>
 
