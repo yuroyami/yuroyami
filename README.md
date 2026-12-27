@@ -67,7 +67,7 @@ I write Kotlin-related stuff for Android iOS Desktop (Windows Linux macOS) and t
 <p><sub>2D and 3D plots for Compose, from simple bars to surfaces and globes. Zoom, pan, or save to a file.</sub></p><p></p>
 </td>
 <td align="center" valign="top" width="33.33%">
-<a href="https://github.com/yuroyami/KiteCanvas"><img src="assets/cards/kitecanvas.svg" width="253" alt="KiteCanvas"></a>
+<a href="https://github.com/yuroyami/KiteRender"><img src="assets/cards/kiterender.svg" width="253" alt="KiteRender"></a>
 <p><sub>Put your own pixels, video surfaces and vector drawings on the screen of every platform.</sub></p><p></p>
 </td>
 <td align="center" valign="top" width="33.33%">
