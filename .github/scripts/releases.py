@@ -50,7 +50,7 @@ CARDS = {
     "kitecore": ("KiteCore", 600, 171, 0, 0),
     "libmpvkt": ("libmpvKt", 600, 306, 0, 0),
     "kiteweb": ("KiteWeb", 1935, 216, 0, 0),
-    "kiteconfig": ("KiteConfig", 1935, 148, 0, 0),
+    "kiteconfig": ("KiteConfig", 1935, 212, 0, 0),
     "kmp-template": ("kmp-template", 935, None, 0, 0),
     "fet-mcp": ("FET-MCP", 935, None, 0, 0),
 }
