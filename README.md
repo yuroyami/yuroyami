@@ -7,7 +7,7 @@
 
 <div align="center">
 
-I write Kotlin-related stuff for Android iOS Desktop (Windows Linux macOS) and the web, thanks to Kotlin multiplatform and Compose Multiplatform UI.
+I write Kotlin and Compose stuff for Kotlin multiplatform. Most of libraries and apps are built to work on all platforms (Android, iOS, Web, Desktop).
 
 ### Apps &nbsp;<img src="https://img.shields.io/badge/100%25_Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" align="absmiddle" alt="100% Kotlin">
 
